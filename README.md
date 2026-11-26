@@ -1,4 +1,4 @@
-# Hola, soy Saul Gabriel Gutierrez Zapote 👋
+# Hi, I'm Saul Gabriel Gutierrez Zapote 👋
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Estudiante+de+Ingenier%C3%ADa;Desarrollador+en+formaci%C3%B3n;C%23+%7C+Python+%7C+Java+%7C+Unity)](https://git.io/typing-svg)
 
