@@ -5,7 +5,7 @@
 Estudiante de la **Facultad de Ingeniería, UAEMex**. Me interesa el desarrollo de software, los videojuegos y la administración de sistemas.
 
 🌐 Portafolio: [saulg.is-a.dev](https://saulg.is-a.dev/)
-📸 Instagram: [@saul.sys](https://instagram.com/saul.sys)
+📸 Instagram: [@saul.devp](https://instagram.com/saul.devp)
 
 ---
 
@@ -55,4 +55,4 @@ Estudiante de la **Facultad de Ingeniería, UAEMex**. Me interesa el desarrollo 
 ## 📫 Contacto
 
 - Portafolio: [saulg.is-a.dev](https://saulg.is-a.dev/)
-- Instagram: [@saul.sys](https://instagram.com/saul.sys)
+- Instagram: [@saul.devp](https://instagram.com/saul.devp)
