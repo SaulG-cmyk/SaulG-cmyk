@@ -35,6 +35,7 @@ Estudiante de la **Facultad de Ingeniería, UAEMex**. Me interesa el desarrollo 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
 | [Novvus](https://github.com/SaulG-cmyk/novvus) | Plataforma de gestión empresarial en contenedores, con ocho módulos de negocio | Rust, Next.js, PostgreSQL 16 |
+| [Lugo Castro Herramientas](https://luar.pythonanywhere.com/) | Frontend editorial para un distribuidor industrial, con catálogo, buscador y flujo de cotización | Frontend |
 | [Portafolio web](https://github.com/SaulG-cmyk/saulg-cmyk.github.io) | Mi portafolio personal | JavaScript |
 | [Programming-Theory-Repo](https://github.com/SaulG-cmyk/Programming-Theory-Repo) | Prácticas de teoría de programación | C# |
 | [Project-Data-Persistence](https://github.com/SaulG-cmyk/Project-Data-Persistence) | Práctica de persistencia de datos | Unity, ShaderLab |
